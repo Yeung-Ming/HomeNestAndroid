@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HomeNest</string>
+    <string name="service_description">房间电器语音控制</string>
+</resources>
